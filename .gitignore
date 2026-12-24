@@ -1,15 +1,12 @@
-# ===== 运行时数据（含访客作答/测试码/配置，绝不入库）=====
-xueji/data/journeys.json
-xueji/data/codes.json
-xueji/data/config.json
-xueji/data/*.bak*
-xueji/runtime/
-community/data/files/
-
 # ===== 凭据与环境（绝不入库）=====
 *.key.txt
 .env
 .env.*
+
+# ===== 运行时数据（绝不入库）=====
+journeys.json
+codes.json
+config.json
 
 # ===== 临时产物 / 备份 =====
 *.bak*
