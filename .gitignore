@@ -1,0 +1,26 @@
+# ===== 运行时数据（含访客作答/测试码/配置，绝不入库）=====
+xueji/data/journeys.json
+xueji/data/codes.json
+xueji/data/config.json
+xueji/data/*.bak*
+xueji/runtime/
+community/data/files/
+
+# ===== 凭据与环境（绝不入库）=====
+*.key.txt
+.env
+.env.*
+
+# ===== 临时产物 / 备份 =====
+*.bak*
+*.tgz
+*.zip
+*.psd
+*.log
+_*.png
+_*.jpg
+
+# ===== 通用 =====
+node_modules/
+.DS_Store
+Thumbs.db

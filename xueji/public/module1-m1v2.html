@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#02090b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>团团的认知光流</title>
+  <link rel="stylesheet" href="/m1v2/style.css">
+</head>
+<body>
+  <main id="m1-app" aria-label="团团的认知光流">
+    <section id="m1-stage" aria-live="polite">
+      <div class="m1-atmosphere" aria-hidden="true">
+        <div class="m1-grid"></div>
+        <div class="m1-glow g1"></div>
+        <div class="m1-glow g2"></div>
+        <div class="m1-stars" id="m1Stars"></div>
+      </div>
+      <div class="m1-scene" id="m1Scene"></div>
+      <div class="m1-fx" id="m1Fx" aria-hidden="true"></div>
+      <div class="m1-node" id="m1Node" aria-hidden="true"></div>
+      <div class="m1-radio" id="m1Radio" role="status">
+        <div class="m1-radio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="m1-radio-text" id="m1RadioText"></div>
+        <div class="m1-radio-dot" aria-hidden="true"></div>
+      </div>
+      <div class="m1-choice" id="m1Choice"></div>
+      <div class="m1-modal-wrap" id="m1Modal" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script type="module" src="/m1v2/main.js"></script>
+</body>
+</html>

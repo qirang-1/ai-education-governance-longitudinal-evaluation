@@ -1,0 +1,12 @@
+services:
+  xueji:
+    build: .
+    ports:
+      - "8920:8920"
+    environment:
+      PORT: "8920"
+      ADMIN_USER: "admin"
+      ADMIN_PASS: "change-me-please"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
