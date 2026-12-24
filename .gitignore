@@ -7,6 +7,7 @@
 journeys.json
 codes.json
 config.json
+community/data/files/
 
 # ===== 临时产物 / 备份 =====
 *.bak*
